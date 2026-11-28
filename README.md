@@ -74,7 +74,7 @@ A curated list of awesome human-human interaction (HHI) resources. If you find a
 
 * ContactGen: Contact-Guided Interactive 3D Human Generation for Partners, *AAAI'24*, [\[Paper\]](https://arxiv.org/abs/2401.17212), [\[Project\]](https://dongjunku.github.io/contactgen/), [\[Code\]](https://github.com/dongjunKu/ContactGen/) ⭐ 19 | 🐛 1 | 🌐 Python | 📅 2024-10-11
 
-* DuetGen: Music Driven Two-Person Dance Generation via Hierarchical Masked Modeling, *SIGGRAPH'25*, [\[Paper\]](https://arxiv.org/abs/2506.18680), [\[Project\]](https://anindita127.github.io/DuetGen/), [\[Code\]](https://github.com/anindita127/DuetGen) ⭐ 14 | 🐛 2 | 🌐 HTML | 📅 2026-01-19
+* DuetGen: Music Driven Two-Person Dance Generation via Hierarchical Masked Modeling, *SIGGRAPH'25*, [\[Paper\]](https://arxiv.org/abs/2506.18680), [\[Project\]](https://anindita127.github.io/DuetGen/), [\[Code\]](https://github.com/anindita127/DuetGen) ⭐ 13 | 🐛 2 | 🌐 HTML | 📅 2026-01-19
 
 * PhysiGen: Integrating Collision-Aware Physical Constraints for High-Fidelity Human-Human Interaction Generation, *ICASSP'26*, [\[Paper\]](https://arxiv.org/abs/2605.00517), [\[Code\]](https://github.com/iSEE-Laboratory/PhysiGen) ⭐ 5 | 🐛 1 | 🌐 Python | 📅 2026-05-29
 
@@ -286,4 +286,4 @@ A curated list of awesome human-human interaction (HHI) resources. If you find a
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
