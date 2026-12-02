@@ -21,7 +21,7 @@
                 "open_issues": 37,
                 "owner": "sebastianstarke",
                 "repo": "AI4Animation",
-                "stars": 8947,
+                "stars": 8951,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:21:13.069Z"
@@ -42,7 +42,7 @@
                 "open_issues": 37,
                 "owner": "sebastianstarke",
                 "repo": "AI4Animation",
-                "stars": 8947,
+                "stars": 8951,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:21:13.069Z"
@@ -249,7 +249,7 @@
                 "id": 1189131010,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-06-06T10:43:30Z",
+                "last_commit": "2026-12-02T01:26:06Z",
                 "open_issues": 3,
                 "owner": "Githubhgh",
                 "repo": "UMF_CVPR",
@@ -347,11 +347,11 @@
                 "id": 1191215559,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-06-19T07:40:13Z",
+                "last_commit": "2026-12-01T09:21:55Z",
                 "open_issues": 2,
                 "owner": "boycehbz",
                 "repo": "StaCOM",
-                "stars": 20,
+                "stars": 21,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:21:13.069Z"
@@ -578,7 +578,7 @@
                 "open_issues": 0,
                 "owner": "zju3dv",
                 "repo": "ready_to_react",
-                "stars": 61,
+                "stars": 62,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:21:13.069Z"
@@ -1005,7 +1005,7 @@
                 "open_issues": 0,
                 "owner": "wenningxu",
                 "repo": "multi-person-interaction",
-                "stars": 15,
+                "stars": 16,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:21:13.069Z"
@@ -1146,7 +1146,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:21:23.112Z",
+    "last_updated": "2026-12-02T12:07:35.849Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome human-human interaction resources.",
